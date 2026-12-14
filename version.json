@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "notes": "Versi pertama.",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "notes": "Notifikasi timer lebih rapi: angka hitung mundur besar + jam mulai–selesai.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "15d40085786f029039f700d17265fcc6405e22f8aa726c22360f016c0e6dd94e",
+  "sha256": "2773169c3c4b2af7552168c258ff7556dc1d4c91fcd91268c91dcb3ada7ebe5a",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
