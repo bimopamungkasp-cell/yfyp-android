@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "notes": "Dynamic Island, angka timer di status bar (Android 16), notif task berikutnya, pengingat Morning Manifesto & Evening Shutdown",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "notes": "Timer gak dobel lagi: kalau Dynamic Island nyala, notif timer jadi senyap (ikon status bar hilang)",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "d26758e638f259f051f3ea178938816f37ea7e38682c7ebd205a9dee58b69987",
+  "sha256": "198e9b3e9cac899cdf35ad432ea1825a46e90e7a6159c1338aabba494da132fa",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
