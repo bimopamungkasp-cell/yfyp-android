@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "notes": "Timer gak dobel lagi: kalau Dynamic Island nyala, notif timer jadi senyap (ikon status bar hilang)",
+  "versionCode": 5,
+  "versionName": "1.3.0",
+  "notes": "💡 Saran coach: notifikasi kalau coach punya usulan jadwal baru (walau aplikasi ditutup). Ketuk → langsung Setuju/Tolak.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "198e9b3e9cac899cdf35ad432ea1825a46e90e7a6159c1338aabba494da132fa",
+  "sha256": "f116276404d4be333a12fd989703ea90c380e1827ba906a893d33f7d63ef752c",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
