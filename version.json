@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "notes": "Notifikasi timer lebih rapi: angka hitung mundur besar + jam mulai–selesai.",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "notes": "Dynamic Island, angka timer di status bar (Android 16), notif task berikutnya, pengingat Morning Manifesto & Evening Shutdown",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "2773169c3c4b2af7552168c258ff7556dc1d4c91fcd91268c91dcb3ada7ebe5a",
+  "sha256": "d26758e638f259f051f3ea178938816f37ea7e38682c7ebd205a9dee58b69987",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
