@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.0",
-  "notes": "💡 Saran coach: notifikasi kalau coach punya usulan jadwal baru (walau aplikasi ditutup). Ketuk → langsung Setuju/Tolak.",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "notes": "💬 Chat Bubble AI Coach + 🤖 Jembatan OpenBot (Asisten YFYP) + 🏝️ Dynamic Island selalu tampil & bisa di-tap kapan aja pas app ditutup buat langsung ngobrol sama coach.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "f116276404d4be333a12fd989703ea90c380e1827ba906a893d33f7d63ef752c",
+  "sha256": "14c0f9027b04fa8ba5c8bb42c4a00860815a50916cae48a53da35feca70b3b59",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
