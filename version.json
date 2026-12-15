@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "notes": "💬 Chat Bubble AI Coach + 🤖 Jembatan OpenBot (Asisten YFYP) + 🏝️ Dynamic Island selalu tampil & bisa di-tap kapan aja pas app ditutup buat langsung ngobrol sama coach.",
+  "versionCode": 7,
+  "versionName": "1.5.0",
+  "notes": "🏝️ Dynamic Island melayang di bawah status bar: bisa digeser bebas, gak ketimpa Spotify/Now Bar, tap 1x mekar jadi kartu gelap + progress bar, tap lagi langsung masuk app.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "14c0f9027b04fa8ba5c8bb42c4a00860815a50916cae48a53da35feca70b3b59",
+  "sha256": "955233bf4f8ef1a783b441d6f734bcbdb7b4d45225bbe4a958e0ba31636ea924",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
