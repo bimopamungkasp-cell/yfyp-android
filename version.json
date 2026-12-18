@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
-  "notes": "🏝️ Dynamic Island: tap pil, catatan task langsung kelihatan sebagai daftar.",
+  "versionCode": 9,
+  "versionName": "1.7.0",
+  "notes": "Chat coach langsung dari Dynamic Island, tanpa nama model, Jurnal pakai folder, kartu 'Mulai lagi' dihapus.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "7f31c9ca5d84d109e8d2c11c4e46f96fc0bb89fa58108f3e768b23e79c5fdcef",
+  "sha256": "f47fff94f66f41331db8989946e5ce3f85c633569339ea2121d1afb069e51cca",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
