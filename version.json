@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "notes": "🏝️ Dynamic Island melayang di bawah status bar: bisa digeser bebas, gak ketimpa Spotify/Now Bar, tap 1x mekar jadi kartu gelap + progress bar, tap lagi langsung masuk app.",
+  "versionCode": 8,
+  "versionName": "1.6.0",
+  "notes": "🏝️ Dynamic Island: tap pil, catatan task langsung kelihatan sebagai daftar.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "955233bf4f8ef1a783b441d6f734bcbdb7b4d45225bbe4a958e0ba31636ea924",
+  "sha256": "7f31c9ca5d84d109e8d2c11c4e46f96fc0bb89fa58108f3e768b23e79c5fdcef",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
