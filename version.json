@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
-  "notes": "Chat coach langsung dari Dynamic Island, tanpa nama model, Jurnal pakai folder, kartu 'Mulai lagi' dihapus.",
+  "versionCode": 10,
+  "versionName": "1.7.1",
+  "notes": "Jurnal dikembalikan ke tampilan awal yang simpel.",
   "url": "https://raw.githubusercontent.com/bimopamungkasp-cell/yfyp-android/main/FiveYearPlan.apk",
-  "sha256": "f47fff94f66f41331db8989946e5ce3f85c633569339ea2121d1afb069e51cca",
+  "sha256": "766fce1867d7b84d06e44a4beea463828f51ff77bb12d69341166109dbd6aaf2",
   "page": "https://github.com/bimopamungkasp-cell/yfyp-android"
 }
